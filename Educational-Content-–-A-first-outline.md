@@ -5,7 +5,7 @@ Our first draft for an Outline:
 Unit: Morphic(Squeak basics)
 1. Move the mouse up and down, left, and right
 2. Let the Mouse grow(change the color (of the borders) for example!(Or change the background color)
-3. Steer the mouse trough a labyrinth to get a piece of cheese. (Let the mouse grow and shrink to pass some 
+3. Steer the mouse through a labyrinth to feet it a piece of cheese. (Let the mouse grow and shrink to pass some 
 4. Clone the mouse(?) and make a sound
 5. Implement some code lines(not all) to make the mouse move on click
 6. ???
