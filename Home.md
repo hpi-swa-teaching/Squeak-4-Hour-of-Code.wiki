@@ -1,6 +1,3 @@
 # Welcome to the SWT17-Project-12 wiki!
 
-We are working together on bringing the first Squeak "Hour Of Code" to the 
-
-
-https://hourofcode.com/de
+We are a group of five students collaborating together on bringing the first Squeak: "Hour Of Code" to the Squeak Smalltalk environment. Squeak is programming language, whose syntax and structure helps students to achieve insights into the complexity of object oriented programming. It is a beginner language, oriented on "real" language. Traditionally people with a background in other programming language have their difficulties as Squeak beginners. With our Squeak: "Hour Of Code" we want to help anyone joining the Squeak community with the first steps and experiences in Squeak: Combing our skill set based on the "software architecture" and "software engineering" courses both powered by the Software Architecture Group at the Hasso Plattner Institute.
