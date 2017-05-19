@@ -2,20 +2,19 @@ For structuring the "Hour Of Code" we are going to differentiate the tutorials i
 
 Our first draft for an Outline:
 
-Unit: Morphic(Squeak basics)
+Unit: Morphic(Squeak introduction)
 1. Move the mouse up and down, left, and right
 2. Let the Mouse grow(change the color (of the borders) for example!(Or change the background color)
-3. Steer the mouse through a labyrinth to feet it a piece of cheese. (Let the mouse grow and shrink to pass some 
-4. Clone the mouse(?) and make a sound
-5. Implement some code lines(not all) to make the mouse move on click
-6. ???
+3. Steer the mouse through a labyrinth to feet it a piece of cheese. (Let the mouse grow and shrink to pass some boundaries)
+4. Clone the mouse(?) and make a sound´
+5. Implement some code lines(not all) to make the mouse move on click(??)
 
 Unit: Squeak Messages explains
 1. unary
 2. binary
 3. keyword messages
 
-Unit: Squeak Syntax( Koans are for learning specifics Squeak Syntax: We want to introduce the syntax basics to make users have a basic understanding of the Koans)(**Differentiate these in more content specific subunits)**
+Unit: Squeak Syntax( Koans are for learning specifics Squeak Syntax: We want to introduce the syntax basics to make users have a basic understanding of the Koans) **Differentiate these in more content specific subunits:**
 1. Variables (values, (pseudo variables) temporary variables and variable assignments)(access global variables)
 2. Characters, Numbers and Symbols
 3. Loops
