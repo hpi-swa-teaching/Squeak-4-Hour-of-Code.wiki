@@ -31,4 +31,4 @@ Image Morph
 Video Morph(?)
 Transform Morph 
 
-**One question that we still discussed: Shall we also introduce the Squeak enviroment or rather not?!**
+**One question that we still discussed: Shall we also introduce the Squeak enviroment or rather not?! (Not)**
