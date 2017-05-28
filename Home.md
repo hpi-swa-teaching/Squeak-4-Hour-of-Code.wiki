@@ -2,12 +2,12 @@
 
 We are a group of five students collaborating together on bringing the first Squeak: "Hour Of Code" to the Squeak Smalltalk environment. Squeak is programming language, whose syntax and structure helps students to achieve insights into the complexity of object oriented programming. It is a beginner language, oriented on "real" language. Traditionally people with a background in other programming language have their difficulties as Squeak beginners. With our Squeak: "Hour Of Code" we want to help anyone joining the Squeak community with the first steps and experiences in Squeak: Combing our skill set based on our "software architecture" and "software engineering" courses both powered by the Software Architecture Group at the Hasso Plattner Institute.
 
-1. Submit more than one activity  could be for different levels, different ages, or other categories; submit each tutorial or activity individually, not as a single URL.
-2. Intermediate and Advanced Lessons  for beginners, learning CS for the first time and advances classes for advanced learners of any age
-3. Lesson plans  student-guided, puzzle-style tutorials and teacher-guided activities should be represented similarly, whether unplugged or using open-sandbox programming environments
-4. Subject Areas  there should be a lesson plan that relates Computer science to any major subject for the different grade bands
-5. Go beyond one hour  hand in follow-on learning materials and encourage teachers and students to continue beyond one hour (main activity should be able to be finished within one hour)
-6. Robotics  If hardware must be used and purchased it will be listed in a dropdown
+1. Submit more than one activity -> could be for different levels, different ages, or other categories; submit each tutorial or activity individually, not as a single URL.
+2. Intermediate and Advanced Lessons ->for beginners, learning CS for the first time and advances classes for advanced learners of any age
+3. Lesson plans -> student-guided, puzzle-style tutorials and teacher-guided activities should be represented similarly, whether unplugged or using open-sandbox programming environments
+4. Subject Areas -> there should be a lesson plan that relates Computer science to any major subject for the different grade bands
+5. Go beyond one hour -> hand in follow-on learning materials and encourage teachers and students to continue beyond one hour (main activity should be able to be finished within one hour)
+6. Robotics -> If hardware must be used and purchased it will be listed in a dropdown
 
 
 General guidelines
